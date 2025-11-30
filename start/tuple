@@ -1,0 +1,98 @@
+list1=["appel","car"]
+tuple1=("appel","car")
+a=4
+"""
+if a==5:
+    print("hello1")
+elif a==4:
+    print("2")
+elif a==3:
+    print("2")
+elif a==2:
+    print("2")
+elif a==1:
+    print("2")
+if a==7:
+    print("5")
+else:
+    print("hi")
+
+
+b=2
+b=3
+b="kemal"
+
+if "":
+    print("1")
+elif b==2:
+    print("2")
+
+if a==4:
+    print("3")
+if b==2:
+    print("4")
+
+
+
+car = 'Audi'
+
+
+print(2>=2)
+
+"""
+
+
+if (2==2 or 2==3) and ((2==2 or 2==3) and (2==2 or 2==3)):
+    print("1")
+
+if (2==2 or 2==3) and (True and True):
+    print("1")
+if (2==2 or 2==3) and True:
+    print("1")
+if True and True:
+    print("1")
+if True:
+    print("1")
+"""
+and 
+1 1 =1
+1 0 = 0
+0 1 = 0 
+0 0 = 0
+or
+1 1 =1
+1 0 = 1
+0 1 = 1
+0 0 = 0
+nor2
+x y 
+1 1 = 0
+1 0 = 1
+0 1 = 1
+0 0 = 0
+
+x=1
+y=1
+if x or y:
+    print("1")
+
+
+
+x y z
+1 1 1= 0
+0 1 0= 1
+0 1 1= 1
+0 0 1= 0
+1 1 1= 1
+0 1 0= 0
+0 1 1= 1
+0 0 1= 1
+if x != y:
+"""
+
+3 loops
+1
+2
+computer win
+
+#rock paper siceris

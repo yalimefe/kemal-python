@@ -1,0 +1,85 @@
+""""
+magicians = ['alice', 'david', 'carolina',"yalim"] 
+for a in magicians: 
+    #a = alice loop 0
+    #a = david loop 1
+    print(1)  #q
+
+
+    print("hello")
+cats = ['alice1', 'david1', 'carolina1',"yalim1"] 
+for cat in cats:
+    pass        #hello
+
+print("hello")
+magicians = ['alice', 'david', 'carolina'] 
+for magician in magicians: 
+    print(f"{magician.title()} , that was a great trick!") 
+    print("hello"+"\n")
+     # take all insiede " " take all variebels inside {}
+
+for value in range(1,5): #5-1=4
+    print("value")
+
+
+numbers = list(range(1,7))
+print(numbers)
+
+even_numbers = list(range(12,2,-1)) 
+print(even_numbers)
+
+
+
+squares = []
+for value in range(1,11):
+    square = value**2  #1=1 2=4
+    squares.append(square)
+print(squares)
+     
+
+digits = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+min1=min(digits)
+max(digits)
+sum(digits)
+
+print(min1)
+
+#for value in range(1,11):
+#    square = value**2 
+squares = [value**2 for value in range(1,11)]
+print(squares)
+
+players = ['charles', 'martina', 'michael', 'florence', 'eli'] 
+
+players1=players
+print(players1)
+players1.append("hello")
+print(players1)
+"""
+
+varibel1="yalim1"
+varibel2=varibel1
+varibel2="yalim2222"
+print(varibel1)
+print(varibel2)
+"""
+friend_foods = my_foods
+#1[['pizza', 'falafel', 'carrot cake'] ]   =2[1]    3[]
+friend_foods = my_foods[:]
+#1[['pizza', 'falafel', 'carrot cake'] ]   2['pizza', 'falafel', 'carrot cake']]    3[]
+"""
+
+my_foods = ['pizza', 'falafel', 'carrot cake'] 
+# This doesn't work:
+friend_foods = my_foods
+
+
+print(friend_foods)
+my_foods.append('cannoli')
+print(my_foods)
+print(friend_foods)
+friend_foods.append('ice cream')
+print("My favorite foods are:")
+print(my_foods)
+print("\nMy friend's favorite foods are:")
+print(friend_foods)

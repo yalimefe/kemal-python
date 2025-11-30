@@ -1,0 +1,30 @@
+yalim="hello world"
+yalim1=12
+yalim2=1.2
+distince_1=12
+distince_2='13'
+yalimupper=yalim.upper()
+yalim_lower=yalim.lower()
+yalimtitle=yalim.title() 
+word1=+distince_1+yalim2
+print("Hello world1"+str(distince_1)+str(word1)) 
+
+print(f"hello world2 {distince_1} {word1}")
+
+
+
+yalim=" hello world "
+yalims=yalim.rstrip()
+yalims1=yalim.lstrip()
+yalims2=yalim.strip()
+print("a"+yalims2+"a")
+
+math1=4**2 # =16
+math2=18//4 # =4   2
+math3=18%4 # =4   2
+#print(math2) 
+#()
+#{}
+#ALT + 7 or 0{
+
+print(f"hello world2 (distince_1) (word1)")

@@ -1,0 +1,70 @@
+"""
+bicycles = ['trek', 'cannondale', 'redline', 'specialized']
+
+
+#message = "My first bicycle was a " + bicycles[0].title() + "."
+#print(message)
+
+
+
+motorcycles = ['honda', 'yamaha', 'suzuki']
+#print(motorcycles)
+#motorcycles[0] = 'ducati'
+#print(motorcycles)
+
+#motorcycles.append('ducati')
+#motorcycles.append('ducati1')
+#print(motorcycles)
+
+
+#print(motorcycles)
+#motorcycles.insert(3, 'ducati')
+#del motorcycles[2]
+#print(motorcycles)
+
+motorcycles = ['honda', 'yamaha', 'suzuki','ducati',"2saf"]
+print(motorcycles)
+motorcycles.remove('ducati')
+#popped_motorcycle = motorcycles.pop() 
+print(motorcycles)
+#print(popped_motorcycle)
+
+
+
+motorcycles = ['honda', 'yamaha', 'suzuki', 'ducati'] 
+print(motorcycles)
+#too_expensive = 'ducati'
+#motorcycles.remove(too_expensive)
+too_expensive=motorcycles.pop()
+print(motorcycles)
+print("\nA " + too_expensive.title() + " is too expensive for me.")
+
+
+
+
+cars = ['bmw', 'audi', 'toyota', 'subaru']
+cars.sort()
+sortedccars=sorted(cars)
+print(sortedccars)
+print(cars)
+cars = ['bmw', 'audi', 'toyota', 'subaru']
+cars1=len(cars)
+print(cars1)
+
+#1
+names = ['john','jack','jamal']
+print(names)()()
+#2
+print("come to my birthday" + names(0))
+print("come to my birthday" + names[1])
+print("come to my birthday" + names[2])
+print(f"come to my birthday {name[2]}")
+
+#print("come to my birthday" + names(0))  ASK YALIM FASTER WAY
+#3
+"""
+list1 = ['honda','audi','subara']
+print("I would like to own a " + list1[0] + ".")
+print("I would like to own a " + list1[1] + ".")
+print(f"I would like to own a {list1[2]}.")
+print(f"come to my birthday {list1[2]}")
